@@ -1,6 +1,6 @@
 # PokeAPI Test Framework
 
-A production-grade API test automation framework built with **Python**, **Pytest**, and **Requests** — targeting the [PokéAPI](https://pokeapi.co/), the world's most comprehensive open Pokémon REST API.
+A production-grade API test automation framework built with **Python**, **Pytest**, and **Requests** — targeting the [PokéAPI](https://pokeapi.co/), the world's most comprehensive open Pokémon REST API. 
 
 Built by [Bhavesh Sutar](https://github.com/sutarbhavesh) as a demonstration of clean, scalable test architecture for digital product platforms.
 
